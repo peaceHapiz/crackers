@@ -1,0 +1,6 @@
+{
+  "name": "Crackers Trading Terminal",
+  "description": "High-fidelity MT5 trading portfolio management and simulation terminal with real-time analytics, copy trading, risk management, and price alarms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
